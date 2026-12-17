@@ -1,7 +1,7 @@
 # AGENTS.md
 
 `cascade-cms-tools` — the MCP server and script-writing skill for
-[`cascade-cms-rest`](https://github.com/Sharkdroid/py-cascade-cms). Both
+[`cascade-cms-rest`](https://github.com/SharkBytes/py-cascade-cms). Both
 depend on the *published* `cascade-cms-rest` package; neither vendors a copy
 of the library's source.
 
